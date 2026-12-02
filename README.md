@@ -8,8 +8,9 @@ Welcome to my GitHub profile! I'm a curious learner passionate about technology,
 
 I'm an aspiring developer exploring the world of software development, AI, automation, and computer vision. My journey is driven by curiosity, experimentation, and the desire to build useful things.
 
+- 🏆 **Most Successful Project Ever — [GestureFlow AI](https://github.com/dhruvgautam126-ops/Gestureflow-ai):** Built and launched a **100% offline-capable** 3D hand-gesture OS controller, offline voice control & OpenWhispr dictation engine, Wi-Fi Air-Grab file handoff system, and cross-platform companion across **Windows, macOS, Android, iOS, and Web** — **officially showcased at the CBSE Expo**!
+- 🏗️ **Previous Milestone (HOME GUARD AI):** Evolved from HomeGuard AI's camera vision & persistent hand-tracking foundation into the full **GestureFlow AI** platform.
 - 🎓 **Currently:** Studying PCM with Informatics Practices.
-- 🏗️ **Building:** HOME GUARD AI — an experimental AI-powered camera vision project.
 - 🤖 **AI Exploration:** Experimenting with multiple AI tools, models, and API integrations.
 - ⚙️ **Automation:** Working on YouTube automation software and workflow automation applications.
 - 🧩 **Projects:** Exploring different software ideas and building practical applications.
@@ -20,10 +21,10 @@ I'm an aspiring developer exploring the world of software development, AI, autom
 
 **Programming**
 - Python
+- JavaScript · Kotlin (Android) · Swift (iOS)
 
 **AI & Computer Vision**
-- OpenCV
-- MediaPipe
+- OpenCV · MediaPipe · 3D Pose Neural Networks (MLP) · Vosk Offline Speech Recognition
 - AI tools and model APIs
 
 **Development Interests**
@@ -32,11 +33,16 @@ I'm an aspiring developer exploring the world of software development, AI, autom
 - API Integrations
 - Software Development
 
+### 🏆 Highlighted Things I Have Built (CBSE Expo & Releases)
+
+- **🌊 [GestureFlow AI](https://github.com/dhruvgautam126-ops/Gestureflow-ai) *(My Most Successful Project Ever · Showcased at the CBSE Expo)*:** Touchless 21-landmark + 26-feature 3D pose MLP hand tracking controlling desktop & mobile cursors, offline Vosk voice wake (`"arise"`, `"shadow sleep"`, `"open wispr"` / `"close wispr"`, camera/AI/mouse/fullscreen controls), Wi-Fi Air-Grab cross-laptop file transfer, 3D WebGL interactive companion ([live site](https://dhruvgautam126-ops.github.io/Gestureflow-ai/)), and native **Windows, macOS, Android & iOS** releases.
+
 ### 🚀 Projects & Experiments
 
 | Project | Description |
 |---|---|
-| 🏠 HOME GUARD AI | Experimental AI-powered camera vision and object recognition |
+| 🏆 **[GestureFlow AI](https://github.com/dhruvgautam126-ops/Gestureflow-ai)** | **Most Successful Project Ever (Showcased at CBSE Expo)** — 100% offline 3D computer-vision OS controller, voice & OpenWhispr dictation, Wi-Fi Air-Grab, Windows/macOS/Android/iOS apps & 3D Web studio |
+| 🏠 HOME GUARD AI | Camera vision and object/hand tracking foundation that evolved into GestureFlow AI |
 | 🎬 YouTube Automation | Exploring automated content creation workflows |
 | ⚙️ Workflow Applications | Experimenting with AI-powered workflow automation |
 | 🤖 AI Integrations | Building experiments using different AI tools and APIs |
